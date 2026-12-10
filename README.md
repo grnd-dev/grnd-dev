@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Cristian Granda 👋
 
-<!--
-**grnd-dev/grnd-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineering** student at Universidad Técnica de Cotopaxi (Ecuador), focused on **Backend** engineering, **Fullstack** web/desktop applications, and relational database design.
 
-Here are some ideas to get you started:
+- 💻 **Custom Software Development:** I build tailored software solutions adapted to the specific requirements of each client, project, or business—ranging from web and desktop applications to administrative workflow automation and inventory control.
+- 🛠️ **Hands-on Experience:** Built clinical and healthcare management systems, point-of-sale (POS) platforms with sales and cash tracking, REST APIs, authentication services, and CLI tools.
+- 🤝 **Mindset & Collaboration:** Enjoy working in teams, taking on new technical challenges, and continuously learning new technologies.
+- 🐧 **Daily workflow:** Linux enthusiast (Arch / CachyOS), Docker Compose, SQL database modeling, and Git.
+- 🎯 **Current focus:** Growing as a Backend / Fullstack Developer while delivering clean, scalable software built around real-world needs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tech Stack
+- **Languages & Frameworks:** Python (FastAPI), Node.js, Go, Java, PHP, C#, JavaScript, HTML5, CSS3
+- **Databases:** PostgreSQL, MySQL, SQL Server, SQLite
+- **Tools & OS:** Linux, Docker, Git, GitHub
